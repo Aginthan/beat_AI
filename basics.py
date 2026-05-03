@@ -247,4 +247,270 @@
 # zfill()	Fills the string with a specified number of 0 values at the beginning
 
 
-        # //
+        # //  Boolean Values
+
+# a = 200
+# b = 33
+
+# if b > a:
+#     print("b is greater than a")
+
+# else:
+#     print("a is greater than b")
+
+
+# print(bool("Hello"))            # Almost any value is true
+# print(bool(15))
+
+# print(bool(""))                 # Except for Empty strings
+# print(bool(0))                  # Except for 0
+# print(bool(["apple", "cherry", "banana"]))      # Any list, tuple, set and dictionary are true except empty ones
+
+# The following will return false
+
+# print(bool(False))
+# print(bool(None))
+# print(bool(0))
+# print(bool(""))
+# print(bool(()))
+# print(bool([]))
+# print(bool({}))
+
+# # We can create functions that return boolean value
+
+# def myfunction():
+#     return True
+
+# print(myfunction())
+
+# if myfunction():
+#     print("Yes!")
+
+# else:
+#     print("No!")
+
+# # Python has built in functions that return boolean value
+
+# x = 200
+
+# print(isinstance(x, str))       # This will return false since x is an integer.
+
+
+                # // Python Operators
+
+# +       # Addition
+# -       # Subtraction
+# *       # Multiplication
+# /       # Division
+# %       # Modulus
+# **      # Exponentiation (Power of)
+# //      # Floor division
+
+# Operator                      # Example
+
+# +=                              x += 3
+# -=                              x -= 3
+# *=                              x *= 3
+# /=                              x /= 3
+# %=                              x %= 3
+# //=                             x //= 3
+# **=                             x **= 3
+# &=                              x &= 3
+# |=                              x |= 3
+# ^=                              x ^= 3
+# >>=                             x >>= 3
+# <<=                             x <<= 3
+# :=                              print(x := 3)
+
+
+
+
+# The Walrus operator
+
+# numbers = [1, 2, 3, 4, 5]
+
+# if (count := len(numbers)) > 3:
+#     print(f"List has {count} elements")
+
+
+# # Chaining Comparison Operators
+
+# x = 5
+# print( 1 < x < 5)
+
+# print(1 < x and x < 10)
+
+# # Logical Operators
+
+# # and             # Returns True if both statements are true
+
+# # or              # Returns True if one of either is true
+
+# # not             # Reverse the result, returns false if the result is true
+
+# # Identity Operators
+
+# ''' Identity Operators are used to compare the objects, not if they are equal
+# but if they are same object with same memory location '''
+
+# is              # Returns True if both variables are the same object
+
+# is not          # Returns True if both variables are not the same object
+
+#%%
+
+# x = ["apple", "banana"]
+# y = ["apple", "banana"]
+# z = x
+
+# print(x is z)
+# print(x is y)
+# print(x == y)
+
+#%%
+
+                # //  Membership operators
+
+# in      # Returns true if a sequence with the specified value present in the object
+# not in  # Returns true if not present
+
+fruits = ["apple", "banana", "cherry"]
+print("pineapple" not in fruits)
+
+
+                # // Bitwise Operators
+
+# & 	AND	                Sets each bit to 1 if both bits are 1	x & y	
+# |	OR	                Sets each bit to 1 if one of two bits is 1	x | y	
+# ^	XOR	                Sets each bit to 1 if only one of two bits is 1	x ^ y	
+# ~	NOT	                Inverts all the bits	~x	
+# <<	Zero fill left shift	Shift left by pushing zeros in from the right and let the leftmost bits fall off	x << 2	
+# >>	Signed right shift	Shift right by pushing copies of the leftmost bit in from the left, and let the rightmost bits fall off	x >> 2
+
+
+                # // Operator Precedence
+
+# Describes the order in which the operations are performed
+
+# Parantheses has the highest precedence
+
+        # Order
+
+# parantheses                                                   ()
+# Exponentiation                                                **
+# Unary plus, Unary Minus, and bitwise NOT                      +x -x ~x
+# multiplication, division, floor division and modulus          * / // %
+# Addition and Subtraction                                      + -
+# bitwise left and right shifts                                 << >>
+# Bitwise AND                                                   &
+# Bitwise XOR                                                   ^
+# Bitwise OR                                                    |
+# Comparisons, Identity and membership operators                ==, !=, >, >=, <, <=, is, is not, in, not in
+# Logical NOT                                                   not
+# AND                                                           and
+# or                                                            OR
+
+
+# if two operators has same precedence we evaluate from left to right
+
+#print(5 + 4 - 7 + 3)
+
+                # // Python LISTS
+
+# Lists are used to store multiple items in a single variable
+# Lists are one of four data types used to store collections of data, others are Tuple, set and dictionary
+
+thislist = ["apple", "banana", "cherry"]
+print(thislist)
+
+# .. Features of lists
+
+# Ordered - It means the items has a defined order and that will not change.
+        # if we add any new item it will be placed at the end of the list
+
+# Changeable - Means we can add, remove and change items in the list after it has been created
+
+# Allow duplicates - Since the lists are indexed, the items can have same value.
+# --------
+
+# To determine the length of the list
+
+print(len(thislist))  # We use len function to determine the length
+
+# ---------
+
+# List - List Data types
+
+# List items can be any data types. Strings, integers and boolean data types
+# Also one list can contain multiple or different data types
+
+list1 = ["abc", 34, True, 40, "male"]
+print(list1)
+print(type(list1))              # Data type is list
+
+# -------
+
+# The list() Constructor
+
+# It is also possible to use list() constructor when creating a new list
+
+thisNextlist = list(("apple", "banana", "cherry"))
+print(thisNextlist)
+
+# -----------
+
+# Python Collections (Arrays)
+
+
+'''
+There are four collection data types in the python programming language:
+
+        - List - Ordered and changeable. Allows duplicate members
+        - Tuple - Ordered and Unchangeable. Allows duplicate members.
+        - Set - unordered, unchangeable but we can add or remove items whenever we like. No duplicate members
+        - Dictionary- Ordered in Python 3.7 before that unordered. No duplicate members
+
+        
+'''
+
+# Accessing List items
+
+# List items can be accessed using Index
+
+print(thislist[1])
+
+'''The first item has the index of 0
+if it is -1 it refers to the last item and -2 means it refers to 2nd last item
+and so on. Essentially it means in reverse.
+'''
+
+
+# Range indexing
+
+# print(thisNextlist[2:5])        # this means items from index 2 to 5 but 5 is not included because range doesn't account to itself
+# print(thislist[:1])             # this means upto index 1
+# print(thislist[1:])             # This means from 1
+# print(thislist[-2,-1])          # this means from the second last element to the last element
+
+
+# Checking the list
+
+if "apple" in thislist:
+    print("Yes apple is in the list")
+
+
+# Changing List value
+
+
+thislist[1] = "Grapes"
+print(thislist)
+
+# This way you can change the elements in the list
+
+thislist = ["apple", "banana", "cherry", "orange", "Kiwi", "Mango"]
+thislist[1:3] = ["Grapes", "Woodapple"]         # this will change the elements within the given range.
+print(thislist)
+
+thislist = ["apple", "banana", "cherry"]
+thislist[1:2] = ["Blackcurrant", "Watermelon"]
+print(thislist)
