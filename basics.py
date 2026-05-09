@@ -1,20 +1,20 @@
-        # Getting multiple user inputs
+# Getting multiple user inputs
 
 # x, y = input("Enter Two Values: ").split()
 # print(x,y)
 
-        # Getting the type of the variable.
+# Getting the type of the variable.
 # x = 10
 # print(type(x))
 
-        # Can Assign one value to multiple variables.
+# Can Assign one value to multiple variables.
 
 # x = y = z = "orange"
 # print(x)
 # print(y)
 # print(z)
 
-        # Unpacking
+# Unpacking
 
 # cars = ["Porche", "Mercedez", "Aston Martin"]
 # x, y, z = cars
@@ -22,7 +22,7 @@
 # print(y)
 # print(z)
 
-        # // Adding Types
+# // Adding Types
 
 # x = "Name"
 # y = 5
@@ -31,7 +31,7 @@
 
 # print(x, y)   # This is the correct way
 
-        # // Global Variable and Local Variables
+# // Global Variable and Local Variables
 
 # x = "Material"      # This is Global Variable can be used by everyone
 
@@ -50,11 +50,11 @@
 #     x = "Inside"   # Since we used global keyword the global variable is changed inside the function
 #     return x
 
-# print(func())     
+# print(func())
 # print(x)          # Now Both should output the same string
 
 
-        # // Data Types
+# // Data Types
 
 # x = " Hello !"                              # str
 # x = 20                                      # int
@@ -72,7 +72,7 @@
 # x = memoryview(bytes(5))                    #memoryview
 # x = None                                    #NoneType
 
-        # // Numeric Data Type
+# // Numeric Data Type
 
 # x = 1
 # y = 2.8
@@ -87,19 +87,19 @@
 # print(c)
 
 
-        # // Random Number Module
+# // Random Number Module
 
 # import random
 
 # print(random.randrange(1, 10))          # Prints a random number within this range.
 
-        # // Python Casting
+# // Python Casting
 
 # x = float("2.8")
 # print(x)
 
 
-        # // Multiline Strings
+# // Multiline Strings
 
 # a = """Hello my name is Aginthan
 # Just Roaming around
@@ -107,7 +107,7 @@
 
 # print(a)
 
-        # // String are Arrays
+# // String are Arrays
 
 # Strings are just arrays of unicode character and can be referenced with index
 
@@ -128,7 +128,7 @@
 # if "expensive" not in txt:
 #     print("No, 'expensive' is NOT present.")
 
-                # // Slicing String
+# // Slicing String
 
 # b = "Hello, World"
 # print(b[2:5])         # This will output the letters in index 2 to 5
@@ -138,9 +138,9 @@
 # print(b[2:])          # This will output from index 2
 
 # print(b[-5:-2])       # This will output index 2 to 5 from end of the string(backwards)
-                
-        
-                # // Modify Strings
+
+
+# // Modify Strings
 
 # a = " Hello, World!"
 
@@ -155,7 +155,7 @@
 # print(a.split(","))             # This will split the words and represent as a list within []
 
 
-                # // String Concatenation
+# // String Concatenation
 
 # a = "Hello"
 # b = "World"
@@ -167,7 +167,7 @@
 # print(a + " " + b)
 
 
-                # // Format - Strings (f strings)
+# // Format - Strings (f strings)
 
 # age = 36
 # txt = f"My name is John, I am {age}"
@@ -247,7 +247,7 @@
 # zfill()	Fills the string with a specified number of 0 values at the beginning
 
 
-        # //  Boolean Values
+# //  Boolean Values
 
 # a = 200
 # b = 33
@@ -296,7 +296,7 @@
 # print(isinstance(x, str))       # This will return false since x is an integer.
 
 
-                # // Python Operators
+# // Python Operators
 
 # +       # Addition
 # -       # Subtraction
@@ -321,8 +321,6 @@
 # >>=                             x >>= 3
 # <<=                             x <<= 3
 # :=                              print(x := 3)
-
-
 
 
 # The Walrus operator
@@ -357,7 +355,7 @@
 
 # is not          # Returns True if both variables are not the same object
 
-#%%
+# %%
 
 # x = ["apple", "banana"]
 # y = ["apple", "banana"]
@@ -367,34 +365,34 @@
 # print(x is y)
 # print(x == y)
 
-#%%
+# %%
 
-                # //  Membership operators
+# //  Membership operators
 
 # in      # Returns true if a sequence with the specified value present in the object
 # not in  # Returns true if not present
 
-fruits = ["apple", "banana", "cherry"]
-print("pineapple" not in fruits)
+# fruits = ["apple", "banana", "cherry"]
+# print("pineapple" not in fruits)
 
 
-                # // Bitwise Operators
+# // Bitwise Operators
 
-# & 	AND	                Sets each bit to 1 if both bits are 1	x & y	
-# |	OR	                Sets each bit to 1 if one of two bits is 1	x | y	
-# ^	XOR	                Sets each bit to 1 if only one of two bits is 1	x ^ y	
-# ~	NOT	                Inverts all the bits	~x	
-# <<	Zero fill left shift	Shift left by pushing zeros in from the right and let the leftmost bits fall off	x << 2	
+# & 	AND	                Sets each bit to 1 if both bits are 1	x & y
+# |	OR	                Sets each bit to 1 if one of two bits is 1	x | y
+# ^	XOR	                Sets each bit to 1 if only one of two bits is 1	x ^ y
+# ~	NOT	                Inverts all the bits	~x
+# <<	Zero fill left shift	Shift left by pushing zeros in from the right and let the leftmost bits fall off	x << 2
 # >>	Signed right shift	Shift right by pushing copies of the leftmost bit in from the left, and let the rightmost bits fall off	x >> 2
 
 
-                # // Operator Precedence
+# // Operator Precedence
 
 # Describes the order in which the operations are performed
 
 # Parantheses has the highest precedence
 
-        # Order
+# Order
 
 # parantheses                                                   ()
 # Exponentiation                                                **
@@ -413,56 +411,56 @@ print("pineapple" not in fruits)
 
 # if two operators has same precedence we evaluate from left to right
 
-#print(5 + 4 - 7 + 3)
+# print(5 + 4 - 7 + 3)
 
-                # // Python LISTS
+# // Python LISTS
 
 # Lists are used to store multiple items in a single variable
 # Lists are one of four data types used to store collections of data, others are Tuple, set and dictionary
 
-thislist = ["apple", "banana", "cherry"]
-print(thislist)
+# thislist = ["apple", "banana", "cherry"]
+# print(thislist)
 
-# .. Features of lists
+# # .. Features of lists
 
-# Ordered - It means the items has a defined order and that will not change.
-        # if we add any new item it will be placed at the end of the list
+# # Ordered - It means the items has a defined order and that will not change.
+#         # if we add any new item it will be placed at the end of the list
 
-# Changeable - Means we can add, remove and change items in the list after it has been created
+# # Changeable - Means we can add, remove and change items in the list after it has been created
 
-# Allow duplicates - Since the lists are indexed, the items can have same value.
-# --------
+# # Allow duplicates - Since the lists are indexed, the items can have same value.
+# # --------
 
-# To determine the length of the list
+# # To determine the length of the list
 
-print(len(thislist))  # We use len function to determine the length
+# print(len(thislist))  # We use len function to determine the length
 
-# ---------
+# # ---------
 
-# List - List Data types
+# # List - List Data types
 
-# List items can be any data types. Strings, integers and boolean data types
-# Also one list can contain multiple or different data types
+# # List items can be any data types. Strings, integers and boolean data types
+# # Also one list can contain multiple or different data types
 
-list1 = ["abc", 34, True, 40, "male"]
-print(list1)
-print(type(list1))              # Data type is list
+# list1 = ["abc", 34, True, 40, "male"]
+# print(list1)
+# print(type(list1))              # Data type is list
 
-# -------
+# # -------
 
-# The list() Constructor
+# # The list() Constructor
 
-# It is also possible to use list() constructor when creating a new list
+# # It is also possible to use list() constructor when creating a new list
 
-thisNextlist = list(("apple", "banana", "cherry"))
-print(thisNextlist)
+# thisNextlist = list(("apple", "banana", "cherry"))
+# print(thisNextlist)
 
-# -----------
+# # -----------
 
-# Python Collections (Arrays)
+# # Python Collections (Arrays)
 
 
-'''
+"""
 There are four collection data types in the python programming language:
 
         - List - Ordered and changeable. Allows duplicate members
@@ -470,47 +468,399 @@ There are four collection data types in the python programming language:
         - Set - unordered, unchangeable but we can add or remove items whenever we like. No duplicate members
         - Dictionary- Ordered in Python 3.7 before that unordered. No duplicate members
 
-        
-'''
 
-# Accessing List items
+"""
 
-# List items can be accessed using Index
+# # Accessing List items
 
-print(thislist[1])
+# # List items can be accessed using Index
 
-'''The first item has the index of 0
+# print(thislist[1])
+
+"""The first item has the index of 0
 if it is -1 it refers to the last item and -2 means it refers to 2nd last item
 and so on. Essentially it means in reverse.
-'''
+"""
 
 
-# Range indexing
+# # Range indexing
 
-# print(thisNextlist[2:5])        # this means items from index 2 to 5 but 5 is not included because range doesn't account to itself
-# print(thislist[:1])             # this means upto index 1
-# print(thislist[1:])             # This means from 1
-# print(thislist[-2,-1])          # this means from the second last element to the last element
-
-
-# Checking the list
-
-if "apple" in thislist:
-    print("Yes apple is in the list")
+# # print(thisNextlist[2:5])        # this means items from index 2 to 5 but 5 is not included because range doesn't account to itself
+# # print(thislist[:1])             # this means upto index 1
+# # print(thislist[1:])             # This means from 1
+# # print(thislist[-2,-1])          # this means from the second last element to the last element
 
 
-# Changing List value
+# # Checking the list
+
+# if "apple" in thislist:
+#     print("Yes apple is in the list")
 
 
-thislist[1] = "Grapes"
-print(thislist)
+# # Changing List value
 
-# This way you can change the elements in the list
 
-thislist = ["apple", "banana", "cherry", "orange", "Kiwi", "Mango"]
-thislist[1:3] = ["Grapes", "Woodapple"]         # this will change the elements within the given range.
-print(thislist)
+# thislist[1] = "Grapes"
+# print(thislist)
+
+# # This way you can change the elements in the list
+
+# thislist = ["apple", "banana", "cherry", "orange", "Kiwi", "Mango"]
+# thislist[1:3] = ["Grapes", "Woodapple"]         # this will change the elements within the given range.
+# print(thislist)
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist[1:2] = ["Blackcurrant", "Watermelon"]
+# print(thislist)
+
+# Insert Items
+
+"""Without replacing any of the existing values, we can use insert() method to insert new list item.
+always this adds list items at specified index.
+"""
+
+#  thislist.insert(2, "Woodapple")
+#  print(thislist)
+
+
+"""
+ Add List Items
+
+ Append Items
+
+ To add we use append()
+
+ Append always add at the end of the list
+
+ """
+# thislist = ["apple", "banana", "cherry"]
+# thislist.append("orange")
+# print(thislist)
+
+"""
+Extend List-
+
+        To append elements from another list to the current list, we use extend()
+
+"""
+# tropical = ["mango", "pineapple", "papaya"]
+# thislist.extend(tropical)
+# print(thislist)
+
+"""
+ Add Any iterable-
+        extend() method not only appends list, we can also add iterable objects like tuples,
+        dictionaries, sets and etc.
+"""
+
+# thislist = ["apple", "banana", "cherry"]
+# thistuple = ("kiwi", "orange")
+# thislist.extend(thistuple)
+# print(thislist)
+
+"""
+Remove List Items-
+        remove() method removes the specified item.
+        If there is more than one item with the specified value. It removes the first
+        occuring one.
+
+"""
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist.remove("apple")
+# print(thislist)
+
+"""
+        We can also remove using specified index
+        using pop(). If we don't specify index pop() will remove the
+        last item
+"""
+
+# thislist.insert(0, "apple")
+# thislist.pop(1)
+# print(thislist)
+
+"""
+        The 'del' keyword also removes elements based on index.
+"""
+
+# del thislist[0]
+# print(thislist)
+
+"""
+        We can also remove an entire list using 'del'
+"""
+
+# del thislist
+# print(thislist)
+
+"""
+        Clear the list-
+                We use clear() to empty the list. The list still remains but there is no content
+
+"""
+
+
+# thislist = ["apple", "banana", "cherry"]
+# thislist.clear()
+# print(thislist)
+
+"""
+                PYTHON LOOP LISTS
+
+                        We can loop through list using for loop:
+
+                        For Loops
+"""
 
 thislist = ["apple", "banana", "cherry"]
-thislist[1:2] = ["Blackcurrant", "Watermelon"]
+
+# for x in thislist:
+#     print(x)
+
+
+# for i in range(len(thislist)):
+#     print(thislist[i])
+
+"""
+        While Loops
+
+"""
+
+# i = 0
+# while i < len(thislist):
+#     print(thislist[i])
+#     i += 1
+
+"""This loop runs until certain condition is met"""
+
+
+"""
+        List Comprehension-
+                Offers a shorter syntax when you want to create a new list based on the
+                of an existing list.
+
+"""
+# fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+# newlist = []
+
+"""
+        Without list comprehensions we have to use for loops
+"""
+
+# for x in fruits:
+#     if "a" in x:
+#         newlist.append(x)
+
+# print(newlist)
+
+"""
+        With list comprehension
+
+"""
+
+# newlist = [x for x in fruits if "a" in x]
+# print(newlist)
+
+
+"""
+        The syntax meaning-
+                newlist = [expression for item in iterable if condition == True]
+
+
+ More examples
+"""
+
+# newlist = [x for x in fruits if x != "apple"]
+
+# print(newlist)
+
+"""
+This one leaves apple because of x != "apple"
+"""
+
+
+# newlist = [x for x in fruits]
+# print(newlist)
+
+"""
+The iterable can be any iterable object, like a list, tuple, set etc.
+
+ We can use the range() function to create iterables
+"""
+
+# newlist = [x for x in range(10)]
+# print(newlist)
+
+# newlist = [x for x in range(10) if x < 5]
+# print(newlist)
+
+
+"""
+We can use expressions to manipulate before it ends up to a new list
+This snippet below demonstrates how to capitalize before changing to a newlist
+"""
+
+# newlist = [x.upper() for x in fruits]
+# print(newlist)
+
+
+"""
+Return orange instead of banana
+
+The below expression say if x is not banana return but if it is banana return orange.
+"""
+
+
+# newlist = [x if x != "banana" else "orange" for x in fruits]
+# print(newlist)
+
+
+"""
+                PYTHON - SORT LISTS
+
+                        Sort List Alphanumerically
+
+                        List objects have a sort() method that will sort the list
+                        alphanumerically, ascending, by default
+
+
+"""
+
+# thislist = ["interstellar", "project hailmary", "solaris", "space odyessy"]
+# thislist.sort()
+# print(thislist)
+
+"""
+Sorting in descending order
+
+"""
+
+# thislist.sort(reverse=True)
+# print(thislist)
+
+
+"""
+We can also sort numbers
+
+
+"""
+
+# thislist = [88, 99, 20, 10, 23]
+# thislist.sort()
+# print(thislist)
+
+"""
+sorting in descending order
+"""
+
+# thislist.sort(reverse=True)
+# print(thislist)
+
+
+"""
+Customizing Sort Function -
+                You can also customize your own function by using the keyword argument
+                "key = function"
+
+                This function will return a number that will be used to sort the list
+                (the lowest number first)
+
+
+"""
+
+
+# def myfunc(n):
+#     return abs(n - 50)
+
+
+# thislist = [100, 50, 65, 82, 23]
+# thislist.sort(key=myfunc)
+# print(thislist)
+
+
+# n = 2.1
+# print(abs(n - 1))  # Returns Absolute value for example if abs(-1) = 1
+
+"""
+By default the sort() method is case sensitive, resulting in all capital letters being
+sorted before lower case.
+We can use built in functions as key functions when sorting the list
+
+
+"""
+# thislist = ["Kohli", "Williamson", "sangakara", "gill"]
+# thislist.sort(key=str.lower)
+# print(thislist)
+
+
+# thislist = [100, 50, 65, 82, 23]
+# thislist.reverse()
+# print(thislist)
+
+
+"""
+Python - Copy Lists
+
+lists cannot be copied simply list2 = list1, because list2 will only be a reference to list1
+any changes made in list1 automatically also be made to list2
+
+We can use built in copy() to copy a list
+"""
+
+# thislist = ["apple", "banana", "cherry"]
+# mylist = thislist.copy()
+# print(mylist)
+
+"""
+
+We can also copy list using list()
+
+
+"""
+# nextlist = list(mylist)
+# print(nextlist)
+
+
+"""
+
+We can also copy a list using : (slice) operator
+
+
+"""
+# thirdlist = mylist[:]
+# print(thirdlist)
+
+
+"""
+
+Python - Join Lists
+
+There are several ways to join the lists.
+The easiest way is using + operator
+
+"""
+
+thislist = ["Hello", "Hi", "Hru"]
+nextlist = ["Sony", "LG", "Samsung"]
+
+combinelist = thislist + nextlist
+print(combinelist)
+
+
+"""
+
+Also we can use append()
+but we have to use for loop to each one by one.
+
+"""
+for x in nextlist:
+    thislist.append(x)
+
+print(thislist)
+
+"""
+We can also use extend() to join lists
+"""
+thislist.extend(nextlist)
 print(thislist)
