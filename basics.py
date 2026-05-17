@@ -613,6 +613,7 @@ Remove List Items-
                         For Loops
 """
 
+
 thislist = ["apple", "banana", "cherry"]
 
 # for x in thislist:
@@ -841,11 +842,11 @@ The easiest way is using + operator
 
 """
 
-thislist = ["Hello", "Hi", "Hru"]
-nextlist = ["Sony", "LG", "Samsung"]
+# thislist = ["Hello", "Hi", "Hru"]
+# nextlist = ["Sony", "LG", "Samsung"]
 
-combinelist = thislist + nextlist
-print(combinelist)
+# combinelist = thislist + nextlist
+# print(combinelist)
 
 
 """
@@ -854,13 +855,166 @@ Also we can use append()
 but we have to use for loop to each one by one.
 
 """
-for x in nextlist:
-    thislist.append(x)
+# for x in nextlist:
+#     thislist.append(x)
 
-print(thislist)
+# print(thislist)
 
 """
 We can also use extend() to join lists
 """
-thislist.extend(nextlist)
-print(thislist)
+# thislist.extend(nextlist)
+# print(thislist)
+
+
+"""
+Python List Methods
+
+
+append()	:Adds an element at the end of the list
+clear()	    :Removes all the elements from the list
+copy()	    :Returns a copy of the list
+count()	    :Returns the number of elements with the specified value
+extend()	:Add the elements of a list (or any iterable), to the end of the current list
+index()	    :Returns the index of the first element with the specified value
+insert()	:Adds an element at the specified position
+pop()	    :Removes the element at the specified position
+remove()	:Removes the item with the specified value
+reverse()	:Reverses the order of the list
+sort()	    :Sorts the list
+
+"""
+
+"""
+
+        Python Tuples
+
+        Tuples are used to store multiple items in a single variable.
+        A tuple is a collection which is ordered and unchangeable.
+
+"""
+
+# thistuple = ("apple", "banana", "cherry")
+# print(thistuple)
+
+
+"""
+        Tuple Items are ordered, unchangeable, and allow duplicate values.
+
+            - Ordered: Items have defined order and cannot be changed.
+            - Unchangeable: Cannot add or remove items after it has been created.
+            - Allow Duplicates: Since they are indexed, they can have same value.
+"""
+
+# print(len(thistuple))
+"""
+ When you want to create a tuple with one item
+ make sure you add a comma at the end of the item
+"""
+
+# unituple = ("Oranges",)
+# print(unituple)
+# print(type(unituple))
+
+"""
+ Tuple can contain any data types
+    - Integers
+    - Strings
+    - Boolean
+
+
+ Also it can contain multiple data types at the same time.
+"""
+
+
+"""
+        Tuple constructor - tuple()
+        It is also possible to use tuple() constructor to make a tuple.
+
+
+"""
+
+
+# nexttuple = tuple(("starwars", "startrek", "moonfall"))
+# print(nexttuple)
+
+
+"""
+        Python collections (Arrays)
+            - There are four collection types of data types in python programming
+                - Lists
+                - Tuple
+                - Set
+                - Dictionary
+
+        Tuples can also be accessed as the same way as list using indexes
+
+
+"""
+
+# if "starwars" in nexttuple:
+#     print(f"Yes {nexttuple[0]} is in the tuple")
+# else:
+#     print("NOOOOOOOOOOOOO")
+
+
+"""
+    Python Update Tuples -
+        Tuples are unchangeable or immutable but there are workarounds.
+        For example we can convert a tuple into a list then change the element and change it
+        back to a tuple.
+"""
+
+# x = ("apple", "banana", "cherry")
+# y = list(x)
+# y[1] = "Mango"
+# x = tuple(y)
+# print(x)
+
+
+"""
+Add items to a tuple
+
+You can add items to a tuple by converting it to a list,
+adding the item, and then converting it back to a tuple.
+
+"""
+
+# y = list(x)
+# y.append("woodapple")
+# x = tuple(y)
+# print(x)
+
+
+"""
+    We can also add tuples
+"""
+
+# y = ("dragon fruit",)
+# # x = x + y
+# x += y
+# print(x)
+
+"""
+
+
+        Unpack Tuples
+"""
+# fruits = ("apple", "banana", "cherry")  # Packing
+# (green, yellow, red) = fruits
+# print(green)
+# print(yellow)
+# print(red)
+
+"""
+        If the number of variables is less than the number of values, you can add an * to the
+        variable name and the values will be assigned to the variable as a list.
+
+
+"""
+
+fruits = ("apple", "banana", "cherry", "strawberry", "raspberry")
+(green, yellow, *red) = fruits
+print(yellow)
+print(green)
+print(red)
